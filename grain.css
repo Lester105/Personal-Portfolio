@@ -272,3 +272,18 @@ body::after {
 .modal-block h4 { gap: 0; }
 .node-bullets li, .modal-results li { padding-left: 0; }
 .node-bullets li::before, .modal-results li::before { content: none; }
+
+
+/* ---------- Side menu (mobile drawer) + remaining navy surfaces: neutral black ---------- */
+.mobile-drawer { background: rgba(5, 5, 5, 0.97); }
+.drawer-link:hover, .drawer-link:active, .drawer-link:focus, .drawer-link:focus-visible { color: #fff; background: transparent; }
+.drawer-close { color: #fff; }
+.drawer-link, .drawer-close, .nav-toggle { -webkit-tap-highlight-color: transparent; }
+.rail-label, .tooltip, .toast { background: rgba(10, 10, 10, 0.94); }
+.tab-list, .filter-chip, .quick-stat-box.glass-card, .capability-row, .const-panel,
+.dock-link-wrap, .form-group input, .form-group textarea { background-color: rgba(255, 255, 255, 0.03); }
+.project-card-editorial { background: transparent; }
+.preloader { background: #050505; }
+@media (max-width: 680px) {
+  .project-card-editorial, .achievement-card, .contact-form-block, .profile-card, .hero-portrait-frame, .constellation { background: rgba(255, 255, 255, 0.03); }
+}
