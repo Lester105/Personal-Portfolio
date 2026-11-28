@@ -13,15 +13,19 @@ Here's a README and About section in the same style as your previous repos.
 ## README.md
 
 ```markdown
-# 🌐 Personal Portfolio — Bradford Lester D. Bonto
+<h1 align="center">🌐 Personal Portfolio — Bradford Lester D. Bonto</h1>
 
-[![HTML5](https://img.shields.io/badge/HTML5-Structure-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Firebase](https://img.shields.io/badge/Firebase-Hosting-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
-![Status](https://img.shields.io/badge/status-live-brightgreen)
+<p align="center">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-Structure-E34F26?logo=html5&logoColor=white" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-Styling-1572B6?logo=css3&logoColor=white" alt="CSS3" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" /></a>
+  <a href="https://firebase.google.com/"><img src="https://img.shields.io/badge/Firebase-Hosting-FFCA28?logo=firebase&logoColor=black" alt="Firebase" /></a>
+  <img src="https://img.shields.io/badge/status-live-brightgreen" alt="Status" />
+</p>
 
-A custom-built personal portfolio for an **IT Operations & Infrastructure Specialist**, featuring a cinematic dark-blue theme, glassmorphism UI, canvas-based ambient animations, and a fully responsive single-page layout — deployed on Firebase Hosting.
+<p align="center">
+  A custom-built personal portfolio for an <b>IT Operations & Infrastructure Specialist</b>, featuring a cinematic dark-blue theme, glassmorphism UI, canvas-based ambient animations, and a fully responsive single-page layout — deployed on Firebase Hosting.
+</p>
 
 ## 📌 What It Does
 
