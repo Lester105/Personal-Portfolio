@@ -7,7 +7,7 @@
   <meta name="description" content="Portfolio of Bradford Lester D. Bonto: IT Operations and Infrastructure Specialist experienced in Microsoft 365, Entra ID, Intune, Active Directory, Windows endpoints, and PowerShell automation.">
   <meta name="keywords" content="Bradford Bonto, IT Specialist, IT Operations, Infrastructure, Microsoft 365, Entra ID, Intune, PowerShell, Power Automate, Active Directory, ITSM, Naga, Philippines">
   <meta name="author" content="Bradford Lester D. Bonto">
-  <meta name="theme-color" content="#081321">
+  <meta name="theme-color" content="#0F172A">
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=5">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=5">
@@ -17,43 +17,22 @@
   <!-- Typography: Space Grotesk (headings) + Inter (body) + IBM Plex Mono (technical labels) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css?v=6.0.2">
-  <link rel="stylesheet" href="theme.css?v=6.2.0">
+  <link rel="stylesheet" href="theme.css?v=6.3.0">
+  <link rel="stylesheet" href="grain.css?v=1.0.1">
 </head>
 <body class="page-body">
 
   <a href="#main" class="skip-link">Skip to content</a>
 
-  <!-- Atmosphere: gradient sky, floating particles, soft cursor glow -->
-  <div class="fx-bg" aria-hidden="true"><span class="fx-orb o1"></span><span class="fx-orb o2"></span></div>
-  <canvas id="fxParticles" aria-hidden="true"></canvas>
-  <div class="fx-vignette" aria-hidden="true"></div>
-  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="fx-bg" aria-hidden="true"></div>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-
-  <!-- Preloader -->
-  <div id="preloader" class="preloader">
-    <div class="loader-inner">
-      <div class="loader-meta">
-        <span class="loader-name">BRADFORD</span>
-        <span class="loader-status">IT OPERATIONS &amp; INFRASTRUCTURE</span>
-      </div>
-      <div class="loader-line-wrap">
-        <div class="loader-line" id="loaderBar"></div>
-      </div>
-      <span class="loader-counter" id="loaderCount">00%</span>
-    </div>
-  </div>
 
   <!-- Editorial Minimal Header -->
   <header class="site-nav-header" id="siteHeader">
     <div class="nav-container">
-      <a href="#hero" class="nav-brand" aria-label="Bradford Home">
-        <span class="nav-wordmark">BRADFORD</span>
-      </a>
-
       <!-- Desktop Navigation Menu -->
       <nav class="nav-links-menu" id="navLinks" aria-label="Primary">
         <a href="#hero" class="nav-item active">Home</a>
@@ -63,8 +42,6 @@
         <a href="#innovation" class="nav-item">Innovation</a>
         <a href="#experience" class="nav-item">Experience</a>
         <a href="#achievements" class="nav-item">Achievements</a>
-        <a href="#gallery" class="nav-item">Gallery</a>
-        <a href="#music" class="nav-item">Music</a>
         <a href="#contact" class="nav-item">Contact</a>
         <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
       </nav>
@@ -72,7 +49,7 @@
       <!-- Header Utilities -->
       <div class="nav-actions">
         <a href="Bradford_Bonto_Resume.pdf" target="_blank" class="nav-cta-btn" title="View Executive Resume PDF">
-          <span>RESUME</span>
+          <span>Resume</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="cta-arrow">
             <line x1="7" y1="17" x2="17" y2="7"></line>
             <polyline points="7 7 17 7 17 17"></polyline>
@@ -96,16 +73,14 @@
       <button class="drawer-close" id="drawerClose" aria-label="Close Menu">&#10005;</button>
     </div>
     <div class="drawer-nav">
-      <a href="#hero" class="drawer-link"><span class="d-num">01</span> HOME</a>
-      <a href="#about" class="drawer-link"><span class="d-num">02</span> ABOUT</a>
-      <a href="#expertise" class="drawer-link"><span class="d-num">03</span> EXPERTISE</a>
-      <a href="#work" class="drawer-link"><span class="d-num">04</span> SELECTED WORK</a>
-      <a href="#innovation" class="drawer-link"><span class="d-num">05</span> INNOVATION LAB</a>
-      <a href="#experience" class="drawer-link"><span class="d-num">06</span> EXPERIENCE</a>
-      <a href="#achievements" class="drawer-link"><span class="d-num">07</span> ACHIEVEMENTS</a>
-      <a href="#gallery" class="drawer-link"><span class="d-num">08</span> GALLERY</a>
-      <a href="#music" class="drawer-link"><span class="d-num">09</span> MUSIC</a>
-      <a href="#contact" class="drawer-link"><span class="d-num">10</span> CONTACT</a>
+      <a href="#hero" class="drawer-link"><span class="d-num">1</span> Home</a>
+      <a href="#about" class="drawer-link"><span class="d-num">2</span> About</a>
+      <a href="#expertise" class="drawer-link"><span class="d-num">3</span> Expertise</a>
+      <a href="#work" class="drawer-link"><span class="d-num">4</span> Selected work</a>
+      <a href="#innovation" class="drawer-link"><span class="d-num">5</span> Innovation lab</a>
+      <a href="#experience" class="drawer-link"><span class="d-num">6</span> Experience</a>
+      <a href="#achievements" class="drawer-link"><span class="d-num">7</span> Achievements</a>
+      <a href="#contact" class="drawer-link"><span class="d-num">10</span> Contact</a>
     </div>
     <div class="drawer-footer">
       <span class="drawer-email">bradfordbonto1@gmail.com</span>
@@ -121,33 +96,14 @@
          01. HERO EXPERIENCE — Opening Statement & Art Direction
          ========================================================================== -->
     <section class="hero-section" id="hero">
-      <div class="hero-bg" aria-hidden="true"><img src="hero-city-night.jpg" alt="" width="1080" height="1080" fetchpriority="high"></div>
-      <div class="depth-layer" style="--k:-4" aria-hidden="true"><div class="hero-grid-bg"></div><div class="hero-light"></div></div>
-      <div class="hero-glow" data-parallax="0.01" aria-hidden="true"></div>
+      <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
       <div class="studio-container">
-        <!-- Top Meta Strip -->
-        <div class="hero-top-meta">
-          <p class="hero-eyebrow hero-rise" style="--d:.1s"><span class="eyebrow-dot" aria-hidden="true"></span> IT Operations &amp; Infrastructure Specialist</p>
-          <div class="meta-pill text-right hero-rise" style="margin-left: auto; --d:.2s">
-            <span class="meta-label">LOCATION</span>
-            <span class="meta-value">NAGA, PHILIPPINES / GLOBAL REMOTE</span>
-          </div>
-        </div>
-
         <!-- Display Title -->
         <div class="hero-title-wrap">
-          <h1 class="hero-colossal-title hero-mask" style="--d:.25s"><span class="mask-inner">BRADFORD BONTO</span></h1>
-          <p class="hero-tagline hero-rise" style="--d:.6s">Engineering efficiency<br><span>Designing possibilities</span></p>
+          <h1 class="hero-colossal-title hero-mask" style="--d:.25s"><span class="mask-inner"><span class="t-line">IT OPERATIONS <i>specialist</i></span><span class="t-line t-right">BRADFORD BONTO</span></span></h1>
           <p class="hero-disciplines hero-rise" style="--d:.8s" aria-label="Disciplines">
             <span>IT Operations</span><i aria-hidden="true">|</i><span>Enterprise Automation</span><i aria-hidden="true">|</i><span>Infrastructure Strategy</span>
           </p>
-        </div>
-
-        <!-- Manifesto Statement -->
-        <div class="hero-manifesto-row hero-rise" style="--d:.9s">
-          <h2 class="hero-manifesto-heading">
-            BRIDGING INFRASTRUCTURE, IDENTITY &amp; <em>WORKFLOW AUTOMATION</em>
-          </h2>
         </div>
 
         <!-- Hero Content Grid -->
@@ -162,14 +118,14 @@
 
             <div class="hero-button-group">
               <a href="#work" class="btn-primary">
-                <span>EXPLORE MY WORK</span>
+                <span>Explore my work</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon" aria-hidden="true">
                   <line x1="5" y1="12" x2="19" y2="12"></line>
                   <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
               </a>
               <a href="Bradford_Bonto_Resume.pdf" download="Bradford_Bonto_Resume.pdf" class="btn-secondary">
-                <span>DOWNLOAD RESUME</span>
+                <span>Download resume</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                   <polyline points="7 10 12 15 17 10"></polyline>
@@ -182,15 +138,15 @@
             <div class="hero-quick-stats">
               <div class="quick-stat-box">
                 <span class="qs-value">1ST</span>
-                <span class="qs-label">NATIONAL AWARD</span>
+                <span class="qs-label">National award</span>
               </div>
               <div class="quick-stat-box">
                 <span class="qs-value">BS CS</span>
-                <span class="qs-label">BICOL UNIVERSITY (HONORS)</span>
+                <span class="qs-label">Bicol University (honors)</span>
               </div>
               <div class="quick-stat-box">
                 <span class="qs-value">8+</span>
-                <span class="qs-label">VERIFIED CREDENTIALS</span>
+                <span class="qs-label">Verified credentials</span>
               </div>
             </div>
           </div><!-- /hero-bio-column -->
@@ -198,8 +154,6 @@
 
         </div><!-- /hero-main-grid -->
       </div><!-- /studio-container -->
-
-      <a href="#about" class="scroll-indicator hero-rise" style="--d:1.6s" aria-label="Scroll to About section"><span>Scroll</span><i aria-hidden="true"></i></a>
     </section>
 
     <!-- ==========================================================================
@@ -208,11 +162,11 @@
     <section class="about-section" id="about">
       <div class="studio-container">
         <div class="section-badge-row">
-          <span class="editorial-badge">ABOUT / PHILOSOPHY</span>
+          <span class="editorial-badge">About / Philosophy</span>
         </div>
 
         <h2 class="editorial-section-title">
-          BEHIND EVERY SYSTEM IS A <em>WAY OF THINKING</em>
+          Behind every system is a <em>way of thinking</em>
         </h2>
 
         <div class="about-split-grid">
@@ -220,17 +174,17 @@
           <div class="about-image-side">
             <div class="about-photo-frame">
               <img src="bradford-wide.jpg" alt="Bradford Lester D. Bonto at Work" class="about-photo">
-              <div class="photo-overlay-tag">OPERATIONAL EXCELLENCE</div>
+              <div class="photo-overlay-tag">Operational excellence</div>
             </div>
 
             <div class="about-facts-strip">
               <div class="fact-card">
-                <span class="fact-kicker">ACADEMIC DEGREE</span>
+                <span class="fact-kicker">Academic degree</span>
                 <h4 class="fact-heading">B.S. in Computer Science</h4>
                 <p class="fact-desc">Bicol University / Honors, Dean's Lister &amp; Academic Awardee</p>
               </div>
               <div class="fact-card">
-                <span class="fact-kicker">GOVERNMENT RECOGNITION</span>
+                <span class="fact-kicker">Government recognition</span>
                 <h4 class="fact-heading">Civil Service Professional</h4>
                 <p class="fact-desc">Official Professional Passer (2022 Certification)</p>
               </div>
@@ -240,7 +194,7 @@
           <!-- Professional profile sheet -->
           <div class="about-narrative-side">
             <div class="profile-card glass-card">
-              <span class="profile-kicker">PROFESSIONAL PROFILE</span>
+              <span class="profile-kicker">Professional profile</span>
               <h3 class="profile-name">Bradford Lester D. Bonto</h3>
               <p class="profile-role">IT Operations &amp; Infrastructure Specialist</p>
               <dl class="profile-attrs">
@@ -252,54 +206,28 @@
 
               <div data-tabs>
                 <div class="tab-list" role="tablist" aria-label="Profile sections">
-                  <button type="button" role="tab" id="tab-background" aria-controls="panel-background" aria-selected="true" class="tab-btn is-active">Background</button>
-                  <button type="button" role="tab" id="tab-expertise" aria-controls="panel-expertise" aria-selected="false" tabindex="-1" class="tab-btn">Expertise</button>
+                  <button type="button" role="tab" id="tab-expertise" aria-controls="panel-expertise" aria-selected="true" class="tab-btn is-active">Expertise</button>
                   <button type="button" role="tab" id="tab-journey" aria-controls="panel-journey" aria-selected="false" tabindex="-1" class="tab-btn">Career Journey</button>
                 </div>
 
-                <div class="tab-panel" role="tabpanel" id="panel-background" aria-labelledby="tab-background">
-            <div class="narrative-block">
-              <span class="narrative-index">01 / FOUNDATIONS</span>
-              <h3 class="narrative-heading">Computer Scientist by Rigor. Operational Strategist by Execution</h3>
-              <p>
-                My background in Computer Science at Bicol University grounded me in algorithmic discipline, relational data architecture, and software design. Early on, as lead developer for a national health informatics initiative that earned <strong>1st Place in a National Competition</strong>, I experienced how structured code directly solves real-world human challenges.
-              </p>
-            </div>
-
-            <div class="narrative-block">
-              <span class="narrative-index">02 / SYSTEMS & INFRASTRUCTURE</span>
-              <h3 class="narrative-heading">Operational Discipline & Reliability in Enterprise Support</h3>
-              <p>
-                In enterprise technology, reliability drives business continuity. Whether administering <strong>Microsoft 365, Entra ID, Intune, and Active Directory</strong> for user accounts and endpoint security or creating <strong>PowerShell</strong> and <strong>Power Automate</strong> workflows, my focus is maintaining system availability, supporting standardized device provisioning, and resolving issues through structured root cause analysis.
-              </p>
-            </div>
-
-            <div class="narrative-block">
-              <span class="narrative-index">03 / LEADERSHIP & GOVERNANCE</span>
-              <h3 class="narrative-heading">Translating Strategic Goals into Resilient Infrastructure</h3>
-              <p>
-                As a former Student Council Leadership Awardee and official Civil Service Professional, I bridge engineering detail with executive clarity. Backed by credentials across <strong>Google IT Support, Microsoft Windows 11, ServiceNow IT Leadership, and ITIL</strong>, I build infrastructure that scales cleanly with organizational ambition.
-              </p>
-            </div>
-                </div>
 
                 <div class="tab-panel" role="tabpanel" id="panel-expertise" aria-labelledby="tab-expertise">
                   <ul class="mini-list">
-                  <li><a href="#expertise"><span class="ml-num">01</span><span class="ml-title">Enterprise IT Operations</span><span class="ml-sub">Windows endpoints · Network infrastructure · SLA compliance</span></a></li>
-                  <li><a href="#expertise"><span class="ml-num">02</span><span class="ml-title">Identity &amp; Access Administration</span><span class="ml-sub">Microsoft 365 · Entra ID · Intune · Active Directory</span></a></li>
-                  <li><a href="#expertise"><span class="ml-num">03</span><span class="ml-title">Automation &amp; Scripting</span><span class="ml-sub">PowerShell · Power Automate · Advanced Excel</span></a></li>
-                  <li><a href="#expertise"><span class="ml-num">04</span><span class="ml-title">ITSM &amp; Structured Troubleshooting</span><span class="ml-sub">Root cause analysis · Incident triage · ITIL</span></a></li>
-                  <li><a href="#expertise"><span class="ml-num">05</span><span class="ml-title">IT Asset Lifecycle Management</span><span class="ml-sub">Inventory · Device provisioning · Onboarding / offboarding</span></a></li>
-                  <li><a href="#expertise"><span class="ml-num">06</span><span class="ml-title">Documentation &amp; Continuous Improvement</span><span class="ml-sub">SOPs · Knowledge base · Operational reporting</span></a></li>
+                  <li><a href="#expertise"><span class="ml-num">1</span><span class="ml-title">Enterprise IT Operations</span><span class="ml-sub">Windows endpoints · Network infrastructure · SLA compliance</span></a></li>
+                  <li><a href="#expertise"><span class="ml-num">2</span><span class="ml-title">Identity &amp; Access Administration</span><span class="ml-sub">Microsoft 365 · Entra ID · Intune · Active Directory</span></a></li>
+                  <li><a href="#expertise"><span class="ml-num">3</span><span class="ml-title">Automation &amp; Scripting</span><span class="ml-sub">PowerShell · Power Automate · Advanced Excel</span></a></li>
+                  <li><a href="#expertise"><span class="ml-num">4</span><span class="ml-title">ITSM &amp; Structured Troubleshooting</span><span class="ml-sub">Root cause analysis · Incident triage · ITIL</span></a></li>
+                  <li><a href="#expertise"><span class="ml-num">5</span><span class="ml-title">IT Asset Lifecycle Management</span><span class="ml-sub">Inventory · Device provisioning · Onboarding / offboarding</span></a></li>
+                  <li><a href="#expertise"><span class="ml-num">6</span><span class="ml-title">Documentation &amp; Continuous Improvement</span><span class="ml-sub">SOPs · Knowledge base · Operational reporting</span></a></li>
                   </ul>
                   <a class="tab-more" href="#expertise">View all capabilities &rarr;</a>
                 </div>
 
                 <div class="tab-panel" role="tabpanel" id="panel-journey" aria-labelledby="tab-journey">
                   <ul class="mini-list">
-                  <li><a href="#experience"><span class="ml-num">01</span><span class="ml-title">IT Operations and Infrastructure Specialist</span><span class="ml-sub">NQX PH · 2024 – Present</span></a></li>
-                  <li><a href="#experience"><span class="ml-num">02</span><span class="ml-title">Technical Support Representative (Tier 1)</span><span class="ml-sub">Quantrics Enterprises Inc. · 2023 – 2024</span></a></li>
-                  <li><a href="#experience"><span class="ml-num">03</span><span class="ml-title">B.S. in Computer Science</span><span class="ml-sub">Bicol University · 2019 – 2023</span></a></li>
+                  <li><a href="#experience"><span class="ml-num">1</span><span class="ml-title">IT Operations and Infrastructure Specialist</span><span class="ml-sub">NQX PH · 2024 – Present</span></a></li>
+                  <li><a href="#experience"><span class="ml-num">2</span><span class="ml-title">Technical Support Representative L1 &amp; L2</span><span class="ml-sub">Quantrics Enterprises Inc. · 2023 – 2024</span></a></li>
+                  <li><a href="#experience"><span class="ml-num">3</span><span class="ml-title">B.S. in Computer Science</span><span class="ml-sub">Bicol University · 2019 – 2023</span></a></li>
                   </ul>
                   <a class="tab-more" href="#experience">Explore the full timeline &rarr;</a>
                 </div>
@@ -316,12 +244,12 @@
     <section class="expertise-section" id="expertise">
       <div class="studio-container">
         <div class="section-badge-row">
-          <span class="editorial-badge">CORE CAPABILITIES</span>
+          <span class="editorial-badge">Core capabilities</span>
         </div>
 
         <div class="expertise-header-row">
           <h2 class="editorial-section-title">
-            WHAT I BRING TO THE <em>TABLE</em>
+            What I bring to the <em>table</em>
           </h2>
           <p class="section-lead-paragraph">
             A refined matrix of technical execution, identity governance, and process automation designed for resilient enterprise ecosystems.
@@ -342,7 +270,7 @@
           <div class="capability-row active" data-exp="01" data-short="IT Operations">
             <div class="cap-left">
               <span class="cap-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c3.5 4.5 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 2.5-6.5 6-11z"/></svg></span>
-              <span class="cap-num">01</span>
+              <span class="cap-num">1</span>
               <h3 class="cap-title">Enterprise IT Operations</h3>
             </div>
             <div class="cap-center">
@@ -362,7 +290,7 @@
           <div class="capability-row" data-exp="02" data-short="Identity &amp; Access">
             <div class="cap-left">
               <span class="cap-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9h11a3 3 0 1 0-3-3M3 15h15a3 3 0 1 1-3 3M3 12h8"/></svg></span>
-              <span class="cap-num">02</span>
+              <span class="cap-num">2</span>
               <h3 class="cap-title">Identity & Access Administration</h3>
             </div>
             <div class="cap-center">
@@ -382,7 +310,7 @@
           <div class="capability-row" data-exp="03" data-short="Automation">
             <div class="cap-left">
               <span class="cap-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-6 1-9z"/></svg></span>
-              <span class="cap-num">03</span>
+              <span class="cap-num">3</span>
               <h3 class="cap-title">Automation & Scripting</h3>
             </div>
             <div class="cap-center">
@@ -402,7 +330,7 @@
           <div class="capability-row" data-exp="04" data-short="ITSM &amp; RCA">
             <div class="cap-left">
               <span class="cap-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19c3-5 6-8 10-10"/></svg></span>
-              <span class="cap-num">04</span>
+              <span class="cap-num">4</span>
               <h3 class="cap-title">ITSM & Structured Troubleshooting</h3>
             </div>
             <div class="cap-center">
@@ -422,7 +350,7 @@
           <div class="capability-row" data-exp="05" data-short="Asset Lifecycle">
             <div class="cap-left">
               <span class="cap-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l6 6-6 12-6-12zM6 9h12"/></svg></span>
-              <span class="cap-num">05</span>
+              <span class="cap-num">5</span>
               <h3 class="cap-title">IT Asset Lifecycle Management</h3>
             </div>
             <div class="cap-center">
@@ -442,7 +370,7 @@
           <div class="capability-row" data-exp="06" data-short="Documentation">
             <div class="cap-left">
               <span class="cap-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg></span>
-              <span class="cap-num">06</span>
+              <span class="cap-num">6</span>
               <h3 class="cap-title">Documentation & Continuous Improvement</h3>
             </div>
             <div class="cap-center">
@@ -467,12 +395,12 @@
     <section class="work-section" id="work">
       <div class="studio-container">
         <div class="section-badge-row">
-          <span class="editorial-badge">SELECTED WORK / PORTFOLIO</span>
+          <span class="editorial-badge">Selected work</span>
         </div>
 
         <div class="work-header-row">
           <h2 class="editorial-section-title">
-            PROVEN IMPACT <em>MEASURABLE SYSTEMS</em>
+            Proven impact, <em>measurable systems</em>
           </h2>
           <p class="section-lead-paragraph">
             A curated archive of verified platforms, enterprise automation engines, and machine learning research.
@@ -480,11 +408,8 @@
         </div>
 
         <div class="filter-bar" role="group" aria-label="Filter projects by category">
-          <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">All Projects</button>
-          <button type="button" class="filter-chip" data-filter="ops" aria-pressed="false">IT Operations &amp; Automation</button>
-          <button type="button" class="filter-chip" data-filter="health" aria-pressed="false">Health Informatics</button>
-          <button type="button" class="filter-chip" data-filter="research" aria-pressed="false">ML Research</button>
-          <span class="filter-count" id="filterCount" aria-live="polite">Showing 4 of 4 projects</span>
+          <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">All projects</button>
+          <span class="filter-count" id="filterCount" aria-live="polite">Showing 8 of 8 projects</span>
         </div>
 
         <!-- Project Gallery Stack -->
@@ -494,10 +419,10 @@
           <article class="project-card-editorial glass-card" data-category="health">
             <div class="project-card-meta">
               <div class="proj-id-group">
-                <span class="proj-index">01</span>
-                <span class="proj-tag-award">1ST PLACE NATIONAL AWARD</span>
+                <span class="proj-index">1</span>
+                <span class="proj-tag-award">1st place national award</span>
               </div>
-              <span class="proj-category">HEALTH INFORMATICS / FULL-STACK PLATFORM</span>
+              <span class="proj-category">Health informatics / Full-stack platform</span>
             </div>
 
             <div class="project-card-content">
@@ -510,26 +435,33 @@
                 <div class="proj-metrics-row">
                   <div class="p-stat">
                     <span class="ps-num">1ST</span>
-                    <span class="ps-label">NATIONAL CHAMPION</span>
+                    <span class="ps-label">National champion</span>
                   </div>
                   <div class="p-stat">
                     <span class="ps-num">DEV</span>
-                    <span class="ps-label">SOFTWARE DEVELOPER</span>
+                    <span class="ps-label">Software developer</span>
                   </div>
                   <div class="p-stat">
                     <span class="ps-num">WHO</span>
-                    <span class="ps-label">GROWTH STANDARDS</span>
+                    <span class="ps-label">Growth standards</span>
                   </div>
                 </div>
 
                 <div class="proj-action-row">
                   <button class="btn-expand-blueprint" data-project="malnutrition">
-                    <span>SEE MORE</span>
+                    <span>See more</span>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
                       <line x1="7" y1="17" x2="17" y2="7"></line>
                       <polyline points="7 7 17 7 17 17"></polyline>
                     </svg>
                   </button>
+                  <a class="btn-expand-blueprint" href="https://github.com/Lester105/Hackathon-NNC-" target="_blank" rel="noopener noreferrer">
+                    <span>View source on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
                 </div>
               </div>
 
@@ -537,14 +469,14 @@
                 <div class="proj-blueprint-box">
                   <div class="blueprint-header">
                     <span class="bp-dot"></span>
-                    <span class="bp-title">SYSTEM ARCHITECTURE // HEALTH INFORMATICS</span>
+                    <span class="bp-title">System architecture: health informatics</span>
                   </div>
                   <div class="bp-flow">
-                    <div class="bp-step">01. Rural Health Unit Measurement Input</div>
+                    <div class="bp-step">1. Rural Health Unit Measurement Input</div>
                     <div class="bp-arrow">&#8595;</div>
-                    <div class="bp-step highlight">02. WHO Z-Score Algorithmic Curve Evaluation</div>
+                    <div class="bp-step highlight">2. WHO Z-Score Algorithmic Curve Evaluation</div>
                     <div class="bp-arrow">&#8595;</div>
-                    <div class="bp-step">03. Automated Triage &amp; Heatmap Dashboard</div>
+                    <div class="bp-step">3. Automated Triage &amp; Heatmap Dashboard</div>
                   </div>
                   <div class="bp-stack-pills">
                     <span>Relational Data Modeling</span>
@@ -560,10 +492,10 @@
           <article class="project-card-editorial glass-card" data-category="ops">
             <div class="project-card-meta">
               <div class="proj-id-group">
-                <span class="proj-index">02</span>
-                <span class="proj-tag-ops">PROTOTYPING</span>
+                <span class="proj-index">2</span>
+                <span class="proj-tag-ops">Prototyping</span>
               </div>
-              <span class="proj-category">ITSM / OPERATIONAL REPORTING</span>
+              <span class="proj-category">ITSM / Operational reporting</span>
             </div>
 
             <div class="project-card-content">
@@ -576,26 +508,33 @@
                 <div class="proj-metrics-row">
                   <div class="p-stat">
                     <span class="ps-num">ITSM</span>
-                    <span class="ps-label">SERVICE MANAGEMENT</span>
+                    <span class="ps-label">Service management</span>
                   </div>
                   <div class="p-stat">
                     <span class="ps-num">SLA</span>
-                    <span class="ps-label">COMPLIANCE TRACKING</span>
+                    <span class="ps-label">Compliance tracking</span>
                   </div>
                   <div class="p-stat">
-                    <span class="ps-num">METRICS</span>
-                    <span class="ps-label">OPERATIONAL REPORTS</span>
+                    <span class="ps-num">Metrics</span>
+                    <span class="ps-label">Operational reports</span>
                   </div>
                 </div>
 
                 <div class="proj-action-row">
                   <button class="btn-expand-blueprint" data-project="dashboard">
-                    <span>SEE MORE</span>
+                    <span>See more</span>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
                       <line x1="7" y1="17" x2="17" y2="7"></line>
                       <polyline points="7 7 17 7 17 17"></polyline>
                     </svg>
                   </button>
+                  <a class="btn-expand-blueprint" href="https://github.com/Lester105/it-log-automation" target="_blank" rel="noopener noreferrer">
+                    <span>View source on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
                 </div>
               </div>
 
@@ -603,14 +542,14 @@
                 <div class="proj-blueprint-box">
                   <div class="blueprint-header">
                     <span class="bp-dot"></span>
-                    <span class="bp-title">DATA PIPELINE // OPERATIONAL METRICS</span>
+                    <span class="bp-title">Data pipeline: operational metrics</span>
                   </div>
                   <div class="bp-flow">
-                    <div class="bp-step">01. Incident & Service Request Records</div>
+                    <div class="bp-step">1. Incident & Service Request Records</div>
                     <div class="bp-arrow">&#8595;</div>
-                    <div class="bp-step highlight">02. Data Aggregation &amp; PowerShell / Excel Processing</div>
+                    <div class="bp-step highlight">2. Data Aggregation &amp; PowerShell / Excel Processing</div>
                     <div class="bp-arrow">&#8595;</div>
-                    <div class="bp-step">03. SLA Performance &amp; Operations Dashboard</div>
+                    <div class="bp-step">3. SLA Performance &amp; Operations Dashboard</div>
                   </div>
                   <div class="bp-stack-pills">
                     <span>PowerShell Automation</span>
@@ -626,10 +565,10 @@
           <article class="project-card-editorial glass-card" data-category="ops">
             <div class="project-card-meta">
               <div class="proj-id-group">
-                <span class="proj-index">03</span>
-                <span class="proj-tag-auto">PROTOTYPING</span>
+                <span class="proj-index">3</span>
+                <span class="proj-tag-auto">Prototyping</span>
               </div>
-              <span class="proj-category">IT ASSET & IDENTITY MANAGEMENT</span>
+              <span class="proj-category">IT asset and identity management</span>
             </div>
 
             <div class="project-card-content">
@@ -641,27 +580,34 @@
 
                 <div class="proj-metrics-row">
                   <div class="p-stat">
-                    <span class="ps-num">ASSETS</span>
-                    <span class="ps-label">LIFECYCLE TRACKING</span>
+                    <span class="ps-num">Assets</span>
+                    <span class="ps-label">Lifecycle tracking</span>
                   </div>
                   <div class="p-stat">
                     <span class="ps-num">IAM</span>
-                    <span class="ps-label">ENTRA ID & M365</span>
+                    <span class="ps-label">Entra ID and M365</span>
                   </div>
                   <div class="p-stat">
                     <span class="ps-num">MDM</span>
-                    <span class="ps-label">INTUNE PROVISIONING</span>
+                    <span class="ps-label">Intune provisioning</span>
                   </div>
                 </div>
 
                 <div class="proj-action-row">
                   <button class="btn-expand-blueprint" data-project="lifecycle">
-                    <span>SEE MORE</span>
+                    <span>See more</span>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
                       <line x1="7" y1="17" x2="17" y2="7"></line>
                       <polyline points="7 7 17 7 17 17"></polyline>
                     </svg>
                   </button>
+                  <a class="btn-expand-blueprint" href="https://github.com/Lester105/itam-app" target="_blank" rel="noopener noreferrer">
+                    <span>View source on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
                 </div>
               </div>
 
@@ -669,14 +615,14 @@
                 <div class="proj-blueprint-box">
                   <div class="blueprint-header">
                     <span class="bp-dot"></span>
-                    <span class="bp-title">LIFECYCLE WORKFLOW // PROVISIONING</span>
+                    <span class="bp-title">Lifecycle workflow: provisioning</span>
                   </div>
                   <div class="bp-flow">
-                    <div class="bp-step">01. Onboarding / Offboarding Coordination Request</div>
+                    <div class="bp-step">1. Onboarding / Offboarding Coordination Request</div>
                     <div class="bp-arrow">&#8595;</div>
-                    <div class="bp-step highlight">02. Entra ID / M365 Account &amp; Intune Policy Provisioning</div>
+                    <div class="bp-step highlight">2. Entra ID / M365 Account &amp; Intune Policy Provisioning</div>
                     <div class="bp-arrow">&#8595;</div>
-                    <div class="bp-step">03. Device Allocation &amp; Inventory Asset Logging</div>
+                    <div class="bp-step">3. Device Allocation &amp; Inventory Asset Logging</div>
                   </div>
                   <div class="bp-stack-pills">
                     <span>Microsoft Entra ID & M365</span>
@@ -692,10 +638,10 @@
           <article class="project-card-editorial glass-card" data-category="research">
             <div class="project-card-meta">
               <div class="proj-id-group">
-                <span class="proj-index">04</span>
-                <span class="proj-tag-ml">ACADEMIC RESEARCH</span>
+                <span class="proj-index">4</span>
+                <span class="proj-tag-ml">Academic research</span>
               </div>
-              <span class="proj-category">MACHINE LEARNING / SIGNAL PROCESSING</span>
+              <span class="proj-category">Machine learning / Signal processing</span>
             </div>
 
             <div class="project-card-content">
@@ -707,22 +653,22 @@
 
                 <div class="proj-metrics-row">
                   <div class="p-stat">
-                    <span class="ps-num">THESIS</span>
-                    <span class="ps-label">BS CS RESEARCH</span>
+                    <span class="ps-num">Thesis</span>
+                    <span class="ps-label">BS CS research</span>
                   </div>
                   <div class="p-stat">
                     <span class="ps-num">ML</span>
-                    <span class="ps-label">ACOUSTIC MODELING</span>
+                    <span class="ps-label">Acoustic modeling</span>
                   </div>
                   <div class="p-stat">
-                    <span class="ps-num">DATA</span>
-                    <span class="ps-label">BACKEND & PIPELINES</span>
+                    <span class="ps-num">Data</span>
+                    <span class="ps-label">Backend and pipelines</span>
                   </div>
                 </div>
 
                 <div class="proj-action-row">
                   <button class="btn-expand-blueprint" data-project="thesis">
-                    <span>SEE MORE</span>
+                    <span>See more</span>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
                       <line x1="7" y1="17" x2="17" y2="7"></line>
                       <polyline points="7 7 17 7 17 17"></polyline>
@@ -735,14 +681,14 @@
                 <div class="proj-blueprint-box">
                   <div class="blueprint-header">
                     <span class="bp-dot"></span>
-                    <span class="bp-title">SIGNAL PIPELINE // MFCC EXTRACTION</span>
+                    <span class="bp-title">Signal pipeline: MFCC extraction</span>
                   </div>
                   <div class="bp-flow">
-                    <div class="bp-step">01. Raw Audio Capture &amp; Noise Filtering</div>
+                    <div class="bp-step">1. Raw Audio Capture &amp; Noise Filtering</div>
                     <div class="bp-arrow">&#8595;</div>
-                    <div class="bp-step highlight">02. MFCC &amp; Spectral Centroid Extraction</div>
+                    <div class="bp-step highlight">2. MFCC &amp; Spectral Centroid Extraction</div>
                     <div class="bp-arrow">&#8595;</div>
-                    <div class="bp-step">03. High-Accuracy Phoneme Classification</div>
+                    <div class="bp-step">3. High-Accuracy Phoneme Classification</div>
                   </div>
                   <div class="bp-stack-pills">
                     <span>Python & Librosa</span>
@@ -753,7 +699,131 @@
               </div>
             </div>
           </article>
+
+          <!-- PROJECT 05 -->
+          <article class="project-card-editorial glass-card" data-category="ops">
+            <div class="project-card-meta">
+              <div class="proj-id-group">
+                <span class="proj-index">5</span>
+                <span class="proj-tag-ops">Open source</span>
+              </div>
+              <span class="proj-category">TypeScript / Privacy-first tooling</span>
+            </div>
+            <div class="project-card-content">
+              <div class="proj-text-side">
+                <h3 class="proj-title">PaperPlane Local PDF Editor</h3>
+                <p class="proj-brief">
+                  A small, local-only PDF editor with no account, backend, analytics, cloud storage, or remote runtime assets. Opened PDFs and edits remain in the active tab's memory and are not saved automatically.
+                </p>
+                <div class="proj-action-row">
+                  <a class="btn-expand-blueprint" href="https://github.com/Lester105/paperplane-local-pdf" target="_blank" rel="noopener noreferrer">
+                    <span>View source on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 06 -->
+          <article class="project-card-editorial glass-card" data-category="ops">
+            <div class="project-card-meta">
+              <div class="proj-id-group">
+                <span class="proj-index">6</span>
+                <span class="proj-tag-auto">Open source</span>
+              </div>
+              <span class="proj-category">Web development / Portfolio</span>
+            </div>
+            <div class="project-card-content">
+              <div class="proj-text-side">
+                <h3 class="proj-title">Personal Portfolio</h3>
+                <p class="proj-brief">
+                  A custom-built portfolio for an IT Specialist: a dark-blue theme and a fully responsive vanilla HTML/CSS/JS layout, deployed on Firebase.
+                </p>
+                <div class="proj-action-row">
+                  <a class="btn-expand-blueprint" href="https://github.com/Lester105/Personal-Portfolio" target="_blank" rel="noopener noreferrer">
+                    <span>View source on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 07 -->
+          <article class="project-card-editorial glass-card" data-category="research">
+            <div class="project-card-meta">
+              <div class="proj-id-group">
+                <span class="proj-index">7</span>
+                <span class="proj-tag-ml">Open source</span>
+              </div>
+              <span class="proj-category">Python / Data analysis</span>
+            </div>
+            <div class="project-card-content">
+              <div class="proj-text-side">
+                <h3 class="proj-title">Data Cleaning and Insights Project</h3>
+                <p class="proj-brief">
+                  A Python project that cleans a dataset and generates exploratory insights and visualizations using Pandas, Seaborn, and Matplotlib.
+                </p>
+                <div class="proj-action-row">
+                  <a class="btn-expand-blueprint" href="https://github.com/Lester105/Data-Cleaning-and-Insights-Project" target="_blank" rel="noopener noreferrer">
+                    <span>View source on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 08 -->
+          <article class="project-card-editorial glass-card" data-category="ops">
+            <div class="project-card-meta">
+              <div class="proj-id-group">
+                <span class="proj-index">8</span>
+                <span class="proj-tag-ops">Open source</span>
+              </div>
+              <span class="proj-category">Power BI / Business intelligence</span>
+            </div>
+            <div class="project-card-content">
+              <div class="proj-text-side">
+                <h3 class="proj-title">Power BI Sales Dashboard</h3>
+                <p class="proj-brief">
+                  A Power BI sales dashboard project. Source files are available in the GitHub repository.
+                </p>
+                <div class="proj-action-row">
+                  <a class="btn-expand-blueprint" href="https://github.com/Lester105/powerbi-sales-dashboard" target="_blank" rel="noopener noreferrer">
+                    <span>View source on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
         </div>
+
+        <div class="proj-action-row" style="margin-top: 28px;">
+          <a href="https://github.com/Lester105?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn-secondary btn-github">
+            <span>View all repositories on GitHub</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-svg">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+
       </div>
     </section>
 
@@ -763,12 +833,12 @@
     <section class="innovation-section" id="innovation">
       <div class="studio-container">
         <div class="section-badge-row">
-          <span class="editorial-badge">INNOVATION LAB / PROTOTYPES</span>
+          <span class="editorial-badge">Innovation lab / Prototypes</span>
         </div>
 
         <div class="innovation-header-row">
           <h2 class="editorial-section-title">
-            CONTINUOUS <em>SYSTEM IMPROVEMENT</em>
+            Continuous <em>system improvement</em>
           </h2>
           <p class="section-lead-paragraph">
             In-development tooling, operational automation routines, and data workflows designed to eliminate support friction and improve service delivery.
@@ -779,10 +849,9 @@
         <div class="cinqo-hero-container">
           <div class="cinqo-meta-header">
             <div class="cinqo-brand-pill">
-              <span class="cinqo-badge">INTERNAL SYSTEMS LAB</span>
+              <span class="cinqo-badge">Internal systems lab</span>
               <span class="cinqo-name">Operations &amp; Lifecycle Prototypes</span>
             </div>
-            <span class="cinqo-status">[ ACTIVE DEVELOPMENT &amp; PROTOTYPING ]</span>
           </div>
 
           <div class="cinqo-editorial-layout">
@@ -798,81 +867,64 @@
               <!-- Module 1 -->
               <div class="glass-card cinqo-module-card active" data-cinqo="1">
                 <div class="cm-head">
-                  <span class="cm-num">01</span>
+                  <span class="cm-num">1</span>
                   <h4 class="cm-title">IT Operations Dashboard</h4>
                 </div>
                 <p class="cm-body">
                   Consolidates support incident records, service requests, and SLA compliance metrics for continuous operational reporting.
                 </p>
-                <div class="cm-foot">ITSM // SLA TELEMETRY</div>
+                <div class="cm-foot">ITSM, SLA telemetry</div>
               </div>
 
               <!-- Module 2 -->
               <div class="glass-card cinqo-module-card" data-cinqo="2">
                 <div class="cm-head">
-                  <span class="cm-num">02</span>
+                  <span class="cm-num">2</span>
                   <h4 class="cm-title">Asset &amp; Lifecycle Tracking</h4>
                 </div>
                 <p class="cm-body">
                   Maintains IT asset inventory, device deployment states, and hardware lifecycle records across organizational resources.
                 </p>
-                <div class="cm-foot">INVENTORY // ASSET GOVERNANCE</div>
+                <div class="cm-foot">Inventory, asset governance</div>
               </div>
 
               <!-- Module 3 -->
               <div class="glass-card cinqo-module-card" data-cinqo="3">
                 <div class="cm-head">
-                  <span class="cm-num">03</span>
+                  <span class="cm-num">3</span>
                   <h4 class="cm-title">User Onboarding / Offboarding</h4>
                 </div>
                 <p class="cm-body">
                   Automates account provisioning, license assignment, and device profile configuration via PowerShell and Power Automate.
                 </p>
-                <div class="cm-foot">M365 // ENTRA ID & INTUNE</div>
+                <div class="cm-foot">M365, Entra ID and Intune</div>
               </div>
 
               <!-- Module 4 -->
               <div class="glass-card cinqo-module-card" data-cinqo="4">
                 <div class="cm-head">
-                  <span class="cm-num">04</span>
+                  <span class="cm-num">4</span>
                   <h4 class="cm-title">Data &amp; Reporting Pipelines</h4>
                 </div>
                 <p class="cm-body">
                   Transforms raw ticketing logs and service records into structured Excel models and KPI reports for data-driven decisions.
                 </p>
-                <div class="cm-foot">ADVANCED EXCEL // POWER QUERY</div>
+                <div class="cm-foot">Advanced Excel, Power Query</div>
               </div>
 
               <!-- Module 5 -->
               <div class="glass-card cinqo-module-card" data-cinqo="5">
                 <div class="cm-head">
-                  <span class="cm-num">05</span>
+                  <span class="cm-num">5</span>
                   <h4 class="cm-title">Troubleshooting Runbooks</h4>
                 </div>
                 <p class="cm-body">
                   Standardizes technical documentation, step-by-step SOPs, and structured root-cause diagnostic workflows.
                 </p>
-                <div class="cm-foot">SOP // KNOWLEDGE ARTICLES</div>
+                <div class="cm-foot">SOPs, knowledge articles</div>
               </div>
             </div>
 
-            <!-- Live System Architecture & Implementation Detail -->
-            <div class="prototype-detail-viewer" id="prototypeDetailViewer">
-              <div class="pd-header">
-                <span class="pd-tag" id="prototypeDetailTag">PROTOTYPE 01 // OPERATIONAL TELEMETRY</span>
-                <span class="pd-status">[ ACTIVE R&amp;D &amp; AUTOMATION ]</span>
-              </div>
-              <h4 class="pd-title" id="prototypeDetailTitle">IT Operations Dashboard</h4>
-              <p class="pd-desc" id="prototypeDetailDesc">
-                Centralizes incident records, service requests, and SLA compliance telemetry into structured operational metrics to support continuous service improvement and data-driven resource planning.
-              </p>
-              <div class="pd-stack" id="prototypeDetailStack">
-                <span>PowerShell Telemetry</span>
-                <span>SLA Governance</span>
-                <span>Executive Reporting</span>
-                <span>Incident Triage</span>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -884,12 +936,12 @@
     <section class="experience-section" id="experience">
       <div class="studio-container">
         <div class="section-badge-row">
-          <span class="editorial-badge">CAREER TIMELINE & CREDENTIALS</span>
+          <span class="editorial-badge">Career timeline and credentials</span>
         </div>
 
         <div class="experience-header-row">
           <h2 class="editorial-section-title">
-            EXPERIENCE BACKED BY <em>RECOGNITION</em>
+            Experience backed by <em>recognition</em>
           </h2>
           <p class="section-lead-paragraph">
             A track record defined by measurable business outcomes, continuous learning, and academic leadership.
@@ -899,7 +951,7 @@
         <div class="stats-band" role="list" aria-label="Career snapshot">
           <div class="stat-cell" role="listitem"><span class="stat-num">1ST</span><span class="stat-cap">National Software Competition</span></div>
           <div class="stat-cell" role="listitem"><span class="stat-num" data-count="8">8</span><span class="stat-cap">Verified Credentials</span></div>
-          <div class="stat-cell" role="listitem"><span class="stat-num" data-count="4">4</span><span class="stat-cap">Featured Projects</span></div>
+          <div class="stat-cell" role="listitem"><span class="stat-num" data-count="8">8</span><span class="stat-cap">Featured Projects</span></div>
           <div class="stat-cell" role="listitem"><span class="stat-num" data-count="5">5</span><span class="stat-cap">Automation Prototypes</span></div>
         </div>
 
@@ -909,8 +961,8 @@
             <!-- Role 1 -->
             <div class="timeline-node">
               <div class="node-meta">
-                <span class="node-year">2024 – PRESENT</span>
-                <span class="node-badge-active">ACTIVE ROLE</span>
+                <span class="node-year">2024 – present</span>
+                <span class="node-badge-active">Active role</span>
               </div>
               <div class="node-content">
                 <h3 class="node-role">IT Operations and Infrastructure Specialist</h3>
@@ -934,10 +986,10 @@
             <div class="timeline-node">
               <div class="node-meta">
                 <span class="node-year">2023 – 2024</span>
-                <span class="node-badge-past">PREVIOUS ROLE</span>
+                <span class="node-badge-past">Previous role</span>
               </div>
               <div class="node-content">
-                <h3 class="node-role">Technical Support Representative (Tier 1)</h3>
+                <h3 class="node-role">Technical Support Representative L1 &amp; L2</h3>
                 <h4 class="node-company">Quantrics Enterprises Inc.</h4>
                 <p class="node-summary">
                   Delivered front-line technical support for critical hardware, OS, network, and account authentication incidents.
@@ -956,7 +1008,7 @@
             <div class="timeline-node">
               <div class="node-meta">
                 <span class="node-year">2019 – 2023</span>
-                <span class="node-badge-past">ACADEMIA</span>
+                <span class="node-badge-past">Academia</span>
               </div>
               <div class="node-content">
                 <h3 class="node-role">Bachelor of Science in Computer Science</h3>
@@ -975,37 +1027,37 @@
           <!-- 8 Verified Accreditations -->
           <div class="credentials-curation-box">
             <div class="curation-header">
-              <span class="curation-title">VERIFIED ACCREDITATIONS</span>
-              <span class="curation-count">[ 8 VERIFIED BADGES ]</span>
+              <span class="curation-title">Verified accreditations</span>
+              <span class="curation-count">8 verified badges</span>
             </div>
 
             <div class="credentials-matrix">
               <div class="cred-item">
-                <span class="cred-issuer">GOOGLE / COURSERA</span>
+                <span class="cred-issuer">Google / Coursera</span>
                 <h4 class="cred-name">Google IT Support Professional</h4>
                 <p class="cred-detail">System Administration, Networks & Security</p>
               </div>
 
               <div class="cred-item">
-                <span class="cred-issuer">MICROSOFT</span>
+                <span class="cred-issuer">Microsoft</span>
                 <h4 class="cred-name">Windows 11 IT Support Specialist</h4>
                 <p class="cred-detail">Enterprise Endpoint Configuration</p>
               </div>
 
               <div class="cred-item">
-                <span class="cred-issuer">SERVICENOW / COMPTIA</span>
+                <span class="cred-issuer">ServiceNow / CompTIA</span>
                 <h4 class="cred-name">IT Leadership Professional</h4>
                 <p class="cred-detail">ITSM & Digital Transformation</p>
               </div>
 
               <div class="cred-item">
-                <span class="cred-issuer">ITIL FRAMEWORK</span>
+                <span class="cred-issuer">ITIL framework</span>
                 <h4 class="cred-name">ITIL Preparation Certificates</h4>
                 <p class="cred-detail">Service Value System & Continual Improvement</p>
               </div>
 
               <div class="cred-item">
-                <span class="cred-issuer">COMPTIA</span>
+                <span class="cred-issuer">CompTIA</span>
                 <h4 class="cred-name">CompTIA A+ & Fundamentals Prep</h4>
                 <p class="cred-detail">Hardware & Infrastructure Diagnosis</p>
               </div>
@@ -1023,7 +1075,7 @@
               </div>
 
               <div class="cred-item">
-                <span class="cred-issuer">CSC PHILIPPINES</span>
+                <span class="cred-issuer">CSC Philippines</span>
                 <h4 class="cred-name">Civil Service Professional Eligibility</h4>
                 <p class="cred-detail">Official Professional Passer (2022)</p>
               </div>
@@ -1037,9 +1089,9 @@
       <div class="studio-container">
         <div class="achievements-head">
           <div class="section-badge-row">
-            <span class="editorial-badge">RECOGNITION / ACHIEVEMENTS</span>
+            <span class="editorial-badge">Recognition / Achievements</span>
           </div>
-          <h2 class="editorial-section-title">A RECORD OF <em>DISTINCTION</em></h2>
+          <h2 class="editorial-section-title">A record of <em>distinction</em></h2>
           <p class="section-lead-paragraph">Verified awards, honors, and credentials earned through competition, academic work, and professional development.</p>
         </div>
         <div class="achievements-grid">
@@ -1096,181 +1148,24 @@
     </section>
 
     <!-- ==========================================================================
-         07. VISUAL ARCHIVE — Cinematic Film Gallery
-         ========================================================================== -->
-    <section class="gallery-section" id="gallery">
-      <div class="studio-container">
-        <div class="section-badge-row">
-          <span class="editorial-badge">VISUAL ARCHIVE // GALLERY</span>
-        </div>
-
-        <div class="gallery-header-row">
-          <h2 class="editorial-section-title">
-            BEYOND THE <em>CONSOLE</em>
-          </h2>
-          <p class="section-lead-paragraph">
-            A curated photographic exhibition capturing deep focus, moments, and personal milestones.
-          </p>
-        </div>
-
-        <!-- Cinematic 5-Still Exhibition Gallery (5 Unique Authentic Photos, Zero Repeats) -->
-        <div class="cinematic-photo-grid">
-          <div class="film-still-card featured" data-photo="bradford-portrait.jpg">
-            <div class="film-still-wrap">
-              <img src="bradford-portrait.jpg" alt="Bradford Portrait" loading="lazy">
-              <div class="film-still-frame">
-                <span class="film-code">STILL 01 // 35MM</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="film-still-card featured" data-photo="bradford-wide.jpg">
-            <div class="film-still-wrap">
-              <img src="bradford-wide.jpg" alt="Bradford Workspace" loading="lazy">
-              <div class="film-still-frame">
-                <span class="film-code">STILL 02 // 35MM</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="film-still-card" data-photo="bradford-casual.jpg">
-            <div class="film-still-wrap">
-              <img src="bradford-casual.jpg" alt="Bradford Casual" loading="lazy">
-              <div class="film-still-frame">
-                <span class="film-code">STILL 03 // 35MM</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="film-still-card" data-photo="bradford-action.jpg">
-            <div class="film-still-wrap">
-              <img src="bradford-action.jpg" alt="Bradford Action" loading="lazy">
-              <div class="film-still-frame">
-                <span class="film-code">STILL 04 // 35MM</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="film-still-card" data-photo="bradford-profile.jpg">
-            <div class="film-still-wrap">
-              <img src="bradford-profile.jpg" alt="Bradford Profile" loading="lazy">
-              <div class="film-still-frame">
-                <span class="film-code">STILL 05 // 35MM</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         08. SPOTIFY EMBEDDED — Soundtrack & Daily Rotation
-         ========================================================================== -->
-    <section class="spotify-section" id="music">
-      <div class="studio-container">
-        <div class="section-badge-row">
-          <span class="editorial-badge">SOUNDTRACK // DAILY ROTATION</span>
-        </div>
-
-        <div class="spotify-header-row">
-          <h2 class="editorial-section-title">
-            SOUNDS THAT POWER <em>FLOW STATE</em>
-          </h2>
-          <p class="section-lead-paragraph">
-            The music on repeat while configuring cloud infrastructure, building PowerShell automation, and architecting systems.
-          </p>
-        </div>
-
-        <div class="spotify-player-container">
-          <!-- Left: Interactive Playlist & Presets Selector -->
-          <div class="spotify-meta-panel">
-            <div class="spotify-badge-header">
-              <svg viewBox="0 0 24 24" fill="#4C9BE8" class="spotify-logo-icon">
-                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.498 17.306c-.215.352-.676.464-1.028.249-2.818-1.722-6.365-2.112-10.542-1.157-.402.092-.801-.16-.893-.562-.092-.403.16-.802.562-.894 4.571-1.045 8.492-.599 11.652 1.336.353.215.464.676.249 1.028zm1.468-3.262c-.27.44-.847.579-1.287.31-3.226-1.982-8.144-2.556-11.96-1.397-.497.151-1.03-.134-1.181-.631-.151-.498.134-1.03.631-1.181 4.368-1.326 9.789-.684 13.487 1.611.44.27.579.847.31 1.287zm.126-3.41c-3.869-2.297-10.248-2.508-13.941-1.387-.593.18-1.22-.155-1.399-.748-.18-.593.155-1.22.748-1.399 4.244-1.288 11.279-1.041 15.742 1.609.533.316.708 1.008.392 1.541-.316.533-1.008.708-1.542.384z"/>
-              </svg>
-              <span class="spotify-status">LIVE ON SPOTIFY</span>
-            </div>
-
-            <h3 class="spotify-panel-title">Curated Playlists & Coding Tracks</h3>
-            <p class="spotify-panel-desc">
-              Select a mood below to switch the player or listen directly on Spotify:
-            </p>
-
-            <div class="spotify-presets-list" id="spotifyPresets">
-              <button class="preset-track-btn" data-spotify="artist/77SW9BnxLY8rJ0RciFqkHh">
-                <span class="preset-num">01</span>
-                <div class="preset-info">
-                  <span class="preset-name">The Neighbourhood</span>
-                  <span class="preset-genre">Alternative / Indie Rock & Atmospheric</span>
-                </div>
-                <span class="preset-indicator">&#9654;</span>
-              </button>
-
-              <button class="preset-track-btn" data-spotify="artist/3yY2gUcIsjMr8hjo51PoJ8">
-                <span class="preset-num">02</span>
-                <div class="preset-info">
-                  <span class="preset-name">The Smiths</span>
-                  <span class="preset-genre">Jangle Pop / Post-Punk Classics</span>
-                </div>
-                <span class="preset-indicator">&#9654;</span>
-              </button>
-
-              <button class="preset-track-btn" data-spotify="artist/3MZsBdqDrRTJihTHQrO6Dq">
-                <span class="preset-num">03</span>
-                <div class="preset-info">
-                  <span class="preset-name">Joji</span>
-                  <span class="preset-genre">Lo-Fi R&B / Dark Melancholic Ballads</span>
-                </div>
-                <span class="preset-indicator">&#9654;</span>
-              </button>
-
-              <button class="preset-track-btn" data-spotify="artist/20JZFwl6HVl6yg8a4H3ZqK">
-                <span class="preset-num">04</span>
-                <div class="preset-info">
-                  <span class="preset-name">Panic! At The Disco</span>
-                  <span class="preset-genre">Pop Punk / Baroque Pop & Anthems</span>
-                </div>
-                <span class="preset-indicator">&#9654;</span>
-              </button>
-
-              <button class="preset-track-btn" data-spotify="track/7HhKuJbtiNbZsEDLNQvOnH">
-                <span class="preset-num">05</span>
-                <div class="preset-info">
-                  <span class="preset-name">If You're Not The One</span>
-                  <span class="preset-genre">Daniel Bedingfield — Single Track</span>
-                </div>
-                <span class="preset-indicator">&#9654;</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Right: Responsive Embedded Spotify Iframe -->
-          <div class="spotify-iframe-wrap">
-            <div id="spotifyEmbedFrame"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
          09. CONTACT SECTION — Colossal Closing Statement
          ========================================================================== -->
     <section class="contact-section" id="contact">
       <div class="studio-container">
         <div class="contact-header-layout">
           <div class="section-badge-row">
-            <span class="editorial-badge">GET IN TOUCH</span>
+            <span class="editorial-badge">Get in touch</span>
           </div>
 
           <h2 class="contact-colossal-heading">
-            LET'S CREATE SOMETHING THAT <em>MATTERS</em>
+            Let's create something that <em>matters</em>
           </h2>
           <p class="contact-lead-paragraph">
             Whether you need to scale enterprise IT operations, automate complex workflows, or architect high-availability systems, let's start a conversation.
           </p>
           <div class="contact-cta-row">
-            <a href="mailto:bradfordbonto1@gmail.com?subject=Portfolio%20Inquiry" class="btn-primary"><span>EMAIL BRADFORD</span></a>
-            <a href="https://linkedin.com/in/bontobradford" target="_blank" rel="noopener noreferrer" class="btn-secondary"><span>VIEW LINKEDIN &#8599;</span></a>
+            <a href="mailto:bradfordbonto1@gmail.com?subject=Portfolio%20Inquiry" class="btn-primary"><span>Email Bradford</span></a>
+            <a href="https://linkedin.com/in/bontobradford" target="_blank" rel="noopener noreferrer" class="btn-secondary"><span>View LinkedIn &#8599;</span></a>
           </div>
         </div>
 
@@ -1278,7 +1173,7 @@
           <!-- Left Details & Resume -->
           <div class="contact-info-block">
             <div class="contact-line">
-              <span class="line-label">DIRECT EMAIL</span>
+              <span class="line-label">Email</span>
               <div class="line-interactive">
                 <a href="mailto:bradfordbonto1@gmail.com" class="line-link">bradfordbonto1@gmail.com</a>
                 <button class="btn-copy-interactive" data-copy="bradfordbonto1@gmail.com" title="Copy Email Address">
@@ -1291,7 +1186,7 @@
             </div>
 
             <div class="contact-line">
-              <span class="line-label">DIRECT PHONE</span>
+              <span class="line-label">Phone</span>
               <div class="line-interactive">
                 <a href="tel:+639672482253" class="line-link">+63 967 248 2253</a>
                 <button class="btn-copy-interactive" data-copy="+639672482253" title="Copy Phone Number">
@@ -1304,14 +1199,14 @@
             </div>
 
             <div class="contact-line">
-              <span class="line-label">PROFESSIONAL NETWORK</span>
+              <span class="line-label">LinkedIn</span>
               <div class="line-interactive">
                 <a href="https://linkedin.com/in/bontobradford" target="_blank" rel="noopener noreferrer" class="line-link">linkedin.com/in/bontobradford ↗</a>
               </div>
             </div>
 
             <div class="contact-line">
-              <span class="line-label">LOCATION & MOBILITY</span>
+              <span class="line-label">Location and mobility</span>
               <span class="line-text">Naga, Philippines (Available for Global Remote & Hybrid)</span>
             </div>
 
@@ -1322,7 +1217,7 @@
                 <p class="rec-sub">Complete verified credentials, technical proficiencies, and career history.</p>
               </div>
               <a href="Bradford_Bonto_Resume.pdf" download="Bradford_Bonto_Resume.pdf" class="btn-download-resume">
-                <span>DOWNLOAD PDF</span>
+                <span>Download PDF</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                   <polyline points="7 10 12 15 17 10"></polyline>
@@ -1338,27 +1233,27 @@
             <form id="contactForm">
               <div class="form-row-2">
                 <div class="form-group">
-                  <label for="senderName" class="form-label">YOUR NAME</label>
+                  <label for="senderName" class="form-label">Your name</label>
                   <input type="text" id="senderName" name="name" required placeholder="Alex Morgan">
                 </div>
                 <div class="form-group">
-                  <label for="senderEmail" class="form-label">YOUR EMAIL</label>
+                  <label for="senderEmail" class="form-label">Your email</label>
                   <input type="email" id="senderEmail" name="email" required placeholder="alex@company.com">
                 </div>
               </div>
 
               <div class="form-group">
-                <label for="senderSubject" class="form-label">SUBJECT</label>
+                <label for="senderSubject" class="form-label">Subject</label>
                 <input type="text" id="senderSubject" name="subject" required placeholder="Strategic IT Operations Role / Consultation">
               </div>
 
               <div class="form-group">
-                <label for="senderMsg" class="form-label">MESSAGE</label>
+                <label for="senderMsg" class="form-label">Message</label>
                 <textarea id="senderMsg" name="message" rows="4" required placeholder="Hi Bradford, we have an opportunity and would love to connect..."></textarea>
               </div>
 
               <button type="submit" class="btn-submit-message" id="formSubmitBtn">
-                <span>TRANSMIT MESSAGE</span>
+                <span>Send message</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <line x1="22" y1="2" x2="11" y2="13"></line>
                   <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
@@ -1377,11 +1272,11 @@
   <footer class="studio-footer">
     <div class="studio-container footer-content">
       <div class="footer-brand-side">
-        <span class="footer-copy">&copy; 2026 BRAD LESTER D. BONTO. ALL RIGHTS RESERVED.</span>
+        <span class="footer-copy">&copy; 2026 Brad Lester D. Bonto. All rights reserved.</span>
       </div>
 
       <div class="footer-signature-side">
-        <span class="footer-quote">SYSTEMS THINKER — TECHNOLOGY INNOVATOR</span>
+        <span class="footer-quote">Systems thinker, technology innovator</span>
         <a href="#hero" class="btn-back-to-top">
           <span>TOP</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1403,45 +1298,12 @@
     </div>
   </div>
 
-  <!-- Interactive Cinematic Photo Lightbox -->
-  <div class="lightbox-overlay" id="photoLightbox">
-    <div class="lightbox-content">
-      <button class="lightbox-close" id="lightboxCloseBtn" aria-label="Close Photo Lightbox">&#10005;</button>
-      <img src="" alt="Enlarged Bradford Film Still" id="lightboxImg" class="lightbox-img">
-    </div>
-  </div>
-
-<!-- Floating Ambient Soundtrack Quick Controller -->
-  <aside class="floating-audio-dock" id="floatingAudioDock" aria-label="Soundtrack Flow State Controller">
-    <div class="dock-link-wrap" id="audioDockTrigger" title="Click to Play / Pause Music" role="button" tabindex="0">
-      <div class="dock-equalizer" id="dockEqualizer" aria-hidden="true">
-        <span class="eq-bar bar-1"></span>
-        <span class="eq-bar bar-2"></span>
-        <span class="eq-bar bar-3"></span>
-        <span class="eq-bar bar-4"></span>
-      </div>
-      <div class="dock-meta">
-        <span class="dock-label" id="dockStatusLabel">TAP ANYWHERE TO PLAY</span>
-        <span class="dock-title" id="dockTrackName">Joji • SLOW DANCING IN THE DARK</span>
-      </div>
-      <button class="dock-toggle-btn" id="dockToggleBtn" aria-label="Play or Pause Soundtrack">
-        <svg id="dockPlaySvg" viewBox="0 0 24 24" fill="currentColor" class="dock-icon-svg">
-          <polygon points="5 3 19 12 5 21 5 3"></polygon>
-        </svg>
-        <svg id="dockPauseSvg" viewBox="0 0 24 24" fill="currentColor" class="dock-icon-svg" style="display:none;">
-          <rect x="6" y="4" width="4" height="16"></rect>
-          <rect x="14" y="4" width="4" height="16"></rect>
-        </svg>
-      </button>
-    </div>
-  </aside>
-
   <!-- Toast Notification Stack -->
   <div class="toast-stack-container" id="toastStack"></div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="script.js?v=6.0.2"></script>
-  <script src="enhance.js?v=6.0.3" defer></script>
+  <script src="script.js?v=6.0.3"></script>
+  <script src="enhance.js?v=6.0.4" defer></script>
 </body>
 </html>

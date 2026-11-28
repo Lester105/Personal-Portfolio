@@ -7,17 +7,17 @@
 
 :root {
   /* Color System — Cinematic Dark Blue Atmosphere (Joji FTC Inspired) */
-  --bg-deep: #050811;
-  --bg-canvas: #080c18;
-  --bg-surface: #0e1628;
-  --bg-card: rgba(13, 20, 36, 0.75);
-  --bg-card-hover: rgba(20, 32, 58, 0.88);
+  --bg-deep: #0F172A;
+  --bg-canvas: #0F172A;
+  --bg-surface: #1E293B;
+  --bg-card: rgba(30, 41, 59, 0.75);
+  --bg-card-hover: rgba(51, 65, 85, 0.88);
 
   --text-warm: #f1f1f1;
   --text-pure: #ffffff;
   --text-silver: #c4c4c4;
   --text-muted: #777777;
-  --text-dark: #050811;
+  --text-dark: #0F172A;
 
   --accent-green: #536b5a;
   --accent-green-glow: rgba(83, 107, 90, 0.3);
@@ -180,7 +180,7 @@ em {
 .preloader {
   position: fixed;
   inset: 0;
-  background-color: #040812;
+  background-color: #0F172A;
   z-index: 10000;
   display: flex;
   align-items: center;
@@ -477,7 +477,7 @@ em {
 .mobile-drawer {
   position: fixed;
   inset: 0;
-  background: #040812;
+  background: #0F172A;
   z-index: 2000;
   display: flex;
   flex-direction: column;
@@ -2094,7 +2094,7 @@ em {
   position: relative;
   aspect-ratio: 4 / 3;
   overflow: hidden;
-  background: #020408;
+  background: #0F172A;
 }
 
 .film-still-wrap img {
@@ -2195,7 +2195,7 @@ em {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   font-weight: 700;
-  color: #4C9BE8;
+  color: #3B82F6;
   letter-spacing: 0.08em;
 }
 
@@ -2235,7 +2235,7 @@ em {
 .preset-track-btn:hover,
 .preset-track-btn.active {
   background: var(--bg-card-hover);
-  border-color: #4C9BE8;
+  border-color: #3B82F6;
   transform: translateX(4px);
 }
 
@@ -2246,7 +2246,7 @@ em {
 }
 
 .preset-track-btn.active .preset-num {
-  color: #4C9BE8;
+  color: #3B82F6;
   font-weight: 700;
 }
 
@@ -2275,7 +2275,7 @@ em {
 }
 
 .preset-track-btn.active .preset-indicator {
-  color: #4C9BE8;
+  color: #3B82F6;
 }
 
 .spotify-iframe-wrap {
@@ -2381,14 +2381,14 @@ em {
 
 .dock-link-wrap:hover {
   background: rgba(14, 24, 44, 0.98);
-  border-color: #4C9BE8;
+  border-color: #3B82F6;
   transform: translateY(-2px);
-  box-shadow: 0 16px 36px rgba(76, 155, 232, 0.25);
+  box-shadow: 0 16px 36px rgba(59, 130, 246, 0.25);
 }
 
 .floating-audio-dock.is-playing .dock-link-wrap {
-  border-color: rgba(76, 155, 232, 0.6);
-  box-shadow: 0 0 24px rgba(76, 155, 232, 0.22), 0 12px 30px rgba(0, 0, 0, 0.55);
+  border-color: rgba(59, 130, 246, 0.6);
+  box-shadow: 0 0 24px rgba(59, 130, 246, 0.22), 0 12px 30px rgba(0, 0, 0, 0.55);
 }
 
 .dock-equalizer {
@@ -2401,7 +2401,7 @@ em {
 .eq-bar {
   width: 2px;
   height: 40%;
-  background: #4C9BE8;
+  background: #3B82F6;
   border-radius: 1px;
   transform-origin: bottom;
   transition: transform var(--trans-fast);
@@ -2453,7 +2453,7 @@ em {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  color: #4C9BE8;
+  color: #3B82F6;
   transition: transform var(--trans-fast);
 }
 

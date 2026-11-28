@@ -68,7 +68,7 @@
         if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
         if (p.x < -10) p.x = w + 10; else if (p.x > w + 10) p.x = -10;
         var tw = p.a * (0.55 + 0.45 * Math.sin(t * 1.2 + p.p));
-        var rgb = p.gold ? '150,195,240' : '213,222,232';
+        var rgb = p.gold ? '255,106,61' : '200,200,200';
         ctx.beginPath();
         ctx.fillStyle = 'rgba(' + rgb + ',' + (tw * 0.18).toFixed(3) + ')';
         ctx.arc(p.x, p.y, p.r * 4, 0, 6.2832);
@@ -223,7 +223,7 @@
       '.about-photo-frame', '.fact-card', '.profile-card', '.skills-hint', '.capability-row',
       '.filter-bar', '.project-card-editorial', '.cinqo-hero-container', '.cinqo-module-card',
       '.timeline-node', '.credentials-curation-box', '.cred-item', '.stats-band', '.achievement-card',
-      '.film-still-card', '.spotify-player-container', '.contact-line',
+      '.contact-line',
       '.resume-editorial-card', '.contact-form-block', '.quick-stat-box'
     ].join(',');
     var keepClass = ['achievement-card', 'stats-band'];
@@ -511,7 +511,7 @@
     var STAR = 'M0-9 7.8-4.5 7.8 4.5 0 9-7.8 4.5-7.8-4.5z';
 
     function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
-    function pad(n) { return (n < 10 ? '0' : '') + n; }
+    function pad(n) { return String(n); }
     function f(n) { return n.toFixed(1); }
 
     function build() {
@@ -766,18 +766,6 @@
     new MutationObserver(sync).observe(menu, { attributes: true, subtree: true, attributeFilter: ['class'] });
     sync();
   })();
-
-  /* ------------------------------------------------------------------
-     Gallery cards: keyboard access
-     ------------------------------------------------------------------ */
-  $$('.film-still-card').forEach(function (c) {
-    c.setAttribute('tabindex', '0');
-    c.setAttribute('role', 'button');
-    c.setAttribute('aria-label', 'Open photo');
-    c.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); c.click(); }
-    });
-  });
 
   // Marked last: CSS that collapses/hides content only applies once every
   // interactive piece above has initialised successfully.
