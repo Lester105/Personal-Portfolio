@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "hannah-rodriguez"
+  },
+  "targets": {
+    "hannah-rodriguez": {
+      "hosting": {
+        "bradford": [
+          "bradford-bonto"
+        ]
+      }
+    }
+  }
+}
